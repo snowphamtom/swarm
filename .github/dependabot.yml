@@ -1,0 +1,16 @@
+# Keeps the GitHub Actions used by this repo's workflows on current releases.
+# Idea after dependabot/dependabot-core (MIT) at fa4269e73b825f77578f742635423b4f2ad9ea72;
+# written fresh from GitHub's documented dependabot.yml schema. Monthly, grouped, max 2 open PRs.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 2
+    groups:
+      actions:
+        patterns:
+          - "*"
+    commit-message:
+      prefix: "ci"
